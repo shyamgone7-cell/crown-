@@ -1,0 +1,16 @@
+{
+  "name": "crown",
+  "version": "1.0.0",
+  "description": "Crown website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["website", "learning"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
